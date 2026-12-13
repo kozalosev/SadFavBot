@@ -115,7 +115,7 @@ func init() {
 		"commands.ref.status.success":                                     "Associated aliases:",
 		"commands.ref.status.success.with.packages":                       "which are present in the following packages:",
 		"commands.ref.status.success.packages.by.alias":                   "Packages containing the alias:",
-		"commands.ref.status.failure":                                     fmt.Sprintf(trStatusFailureTemplateRu, "executing the query"),
+		"commands.ref.status.failure":                                     fmt.Sprintf(trStatusFailureTemplateEn, "executing the query"),
 		"commands.ref.status.no.favs":                                     "There is no favs associated with this object. It's time to make use of the /save command!",
 		"commands.ref.status.no.packages":                                 "There is no packages containing this alias. It's time to make use of the /package command!",
 		"commands.ref.group.hint":                                         "In group chats, reply to the object with /ref, or use /ref <alias> to find the packages containing the alias",
